@@ -15,9 +15,9 @@ open Lake DSL
   native deps in the dependency graph.
 -/
 
-require LPCore from git "https://github.com/leanprover/lp-core" @ "8b6d241bc84e54357aa6628f1b18ff795d53de7e"
+require LPCore from git "https://github.com/leanprover/lp-core" @ "e4fee1520c35548854cff01f7a803dc6e72ab42a"
 
-require LPVerify from git "https://github.com/leanprover/lp-verify" @ "1131b0a11c683d4833cd735c83157a32952ad3aa"
+require LPVerify from git "https://github.com/leanprover/lp-verify" @ "56a1a4ad85f388a83b8f0ed2aed3cc7528117de3"
 
 package LPTactic
 

@@ -134,8 +134,7 @@ elab_rules : tactic
       match backendOverride? with
       | some name =>
         withTheReader Core.Context (fun ctx =>
-          { ctx with options :=
-              LP.Tactic.LP.lp.backend.set ctx.options name }) act
+          ctx.setOptions (LP.Tactic.LP.lp.backend.set ctx.options name)) act
       | none => act
     -- Extra facts `lp [t₁, …]`: elaborate each and add it as a local hypothesis, so
     -- `collectHyps` uses it (matches `linarith [..]`). `only` is accepted but ignored —
